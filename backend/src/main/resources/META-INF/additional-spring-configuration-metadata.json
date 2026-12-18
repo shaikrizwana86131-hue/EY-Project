@@ -1,0 +1,72 @@
+{
+  "groups": [
+    {
+      "name": "mail",
+      "type": "java.util.Map",
+      "description": "SkillSync application mail settings."
+    },
+    {
+      "name": "skillsync",
+      "type": "java.util.Map",
+      "description": "SkillSync application settings."
+    },
+    {
+      "name": "skillsync.cors",
+      "type": "java.util.Map",
+      "description": "Cross-origin resource sharing settings."
+    },
+    {
+      "name": "skillsync.otp",
+      "type": "java.util.Map",
+      "description": "Email OTP settings."
+    },
+    {
+      "name": "skillsync.auth",
+      "type": "java.util.Map",
+      "description": "Authentication lockout settings."
+    }
+  ],
+  "properties": [
+    {
+      "name": "mail.from",
+      "type": "java.lang.String",
+      "description": "Sender address used for application emails.",
+      "defaultValue": "no-reply@skillsync.local"
+    },
+    {
+      "name": "skillsync.cors.allowed-origin-patterns",
+      "type": "java.lang.String",
+      "description": "Comma-separated CORS origin patterns."
+    },
+    {
+      "name": "skillsync.otp.expiry-minutes",
+      "type": "java.lang.Integer",
+      "description": "OTP validity period in minutes.",
+      "defaultValue": 5
+    },
+    {
+      "name": "skillsync.otp.resend-cooldown-seconds",
+      "type": "java.lang.Integer",
+      "description": "Cooldown period before an OTP can be resent.",
+      "defaultValue": 60
+    },
+    {
+      "name": "skillsync.otp.max-attempts",
+      "type": "java.lang.Integer",
+      "description": "Maximum OTP verification attempts.",
+      "defaultValue": 5
+    },
+    {
+      "name": "skillsync.auth.max-login-attempts",
+      "type": "java.lang.Integer",
+      "description": "Failed login attempts before temporary lockout.",
+      "defaultValue": 5
+    },
+    {
+      "name": "skillsync.auth.login-lock-minutes",
+      "type": "java.lang.Integer",
+      "description": "Temporary login lockout duration in minutes.",
+      "defaultValue": 15
+    }
+  ]
+}

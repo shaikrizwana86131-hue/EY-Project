@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Learning plan | SkillSync</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"><link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+  <link href="../css/style.css" rel="stylesheet"><link href="../css/dashboard.css?v=2" rel="stylesheet"><link href="../css/responsive.css" rel="stylesheet">
+</head>
+<body><div class="app-shell">
+  <aside class="sidebar">
+    <a class="brand sidebar-brand" href="../index.html"><span class="brand-mark"><i class="fa-solid fa-link"></i></span><span class="brand-name">SkillSync</span></a><div class="sidebar-label">Workspace</div>
+    <nav class="sidebar-nav"><a class="sidebar-link" href="dashboard.html"><i class="fa-solid fa-house"></i>Overview</a><a class="sidebar-link" href="assessment.html"><i class="fa-solid fa-clipboard-check"></i>Skill assessments</a><a class="sidebar-link" href="skill-gap.html"><i class="fa-solid fa-chart-simple"></i>Skill gap analysis</a><a class="sidebar-link active" href="recommendations.html"><i class="fa-solid fa-route"></i>Learning plan</a><a class="sidebar-link" href="job-roles.html"><i class="fa-solid fa-briefcase"></i>Explore job roles</a><a class="sidebar-link" href="placement-readiness.html"><i class="fa-solid fa-bullseye"></i>Placement readiness</a></nav>
+    <div class="sidebar-label mt-3">Account</div><nav class="sidebar-nav"><a class="sidebar-link" href="profile.html"><i class="fa-regular fa-user"></i>My profile</a></nav>
+    <div class="sidebar-bottom"><div class="sidebar-profile"><span class="avatar avatar-sm">SS</span><div class="flex-grow-1"><strong class="small d-block">Student</strong><span class="small text-muted-custom">Student</span></div><button class="btn btn-sm text-muted-custom p-1" data-action="logout" aria-label="Log out"><i class="fa-solid fa-arrow-right-from-bracket"></i></button></div></div>
+  </aside><div class="sidebar-backdrop"></div>
+  <div class="main-area"><header class="topbar"><div class="d-flex align-items-center gap-3"><button class="mobile-menu-btn" data-toggle-sidebar aria-label="Open navigation"><i class="fa-solid fa-bars"></i></button><h1 class="topbar-title">Learning plan</h1></div><div class="d-flex align-items-center gap-3"><a class="avatar avatar-sm" href="profile.html" aria-label="Open profile">SS</a></div></header>
+    <main class="page-content">
+      <div class="section-title-row"><div><span class="eyebrow">Personalised learning</span><h1 class="mt-1">Your recommended learning plan</h1><p class="text-muted-custom mb-0" id="roadmap-subtitle">Generate and track a prioritized roadmap based on your skill gaps.</p></div>
+        <div class="d-flex gap-2 align-items-center flex-wrap">
+          <label class="visually-hidden" for="roadmap-role-select">Career role</label>
+          <select class="form-select form-select-sm" id="roadmap-role-select" style="min-width:190px"></select>
+          <button type="button" class="btn btn-primary btn-sm" id="generate-roadmap-btn"><i class="fa-solid fa-wand-magic-sparkles me-1"></i>Generate roadmap</button>
+        </div>
+      </div>
+      <section class="welcome-banner mb-4"><div class="d-flex flex-column flex-md-row justify-content-between gap-3 position-relative" style="z-index:1"><div><span class="small text-white-50" id="roadmap-role-badge">YOUR ROADMAP</span><h2 class="h4 fw-bold mt-1" id="roadmap-title">Personalized skill roadmap</h2><p id="roadmap-description">Complete milestones to build skills required for your target career role.</p></div><div class="align-self-md-center"><div class="small text-white-50 mb-1">Roadmap progress</div><div class="d-flex gap-2 align-items-center"><div class="progress" style="width:155px;background:rgba(255,255,255,.2)"><div class="progress-bar bg-white" data-roadmap-progress style="width:0%"></div></div><strong id="roadmap-percent-label">0%</strong></div><span class="small text-white-50" data-roadmap-count>0 of 0 milestones complete</span></div></div></section>
+      <div class="row g-4 mb-4">
+        <div class="col-lg-7"><section class="panel card-surface">
+          <div class="panel-title"><div><h2>Recommended courses &amp; resources</h2><span class="small text-muted-custom">Curated from the SkillSync learning catalog</span></div><span class="badge-soft" id="resources-count-badge">0 resources</span></div>
+          <div id="learning-resources-list"><p class="small text-muted-custom mb-0">Loading learning resources...</p></div>
+        </section></div>
+        <div class="col-lg-5">
+          <section class="panel card-surface mb-4"><div class="panel-title"><div><h2>Skill improvement roadmap</h2><span class="small text-muted-custom">Check off milestones as you complete them</span></div><i class="fa-solid fa-route text-purple"></i></div>
+            <div id="roadmap-milestones-list"><p class="small text-muted-custom mb-0">Loading roadmap milestones...</p></div>
+          </section>
+          <section class="panel card-surface"><div class="panel-title"><h2>Suitable job roles</h2><a href="job-roles.html" class="small text-purple fw-bold">Compare roles</a></div>
+            <div id="suitable-roles-list"><p class="small text-muted-custom mb-0">Loading role matches...</p></div>
+          </section>
+        </div>
+      </div>
+    </main>
+  </div>
+</div>
+<div id="toast-root" class="toast-container position-fixed bottom-0 end-0 p-3"></div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script><script src="../js/api.js"></script><script src="../js/main.js"></script><script src="../js/experience.js?v=4"></script><script src="../js/dashboard.js?v=5"></script></body></html>

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Create account | SkillSync</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet"><link href="css/responsive.css" rel="stylesheet">
+</head>
+<body>
+  <main class="auth-page">
+    <aside class="auth-aside">
+      <a class="brand" href="index.html"><span class="brand-mark"><i class="fa-solid fa-link"></i></span><span class="brand-name text-white">SkillSync</span></a>
+      <div><span class="badge bg-white bg-opacity-10 text-white mb-3">Make your potential actionable</span><h1>Your goals deserve a plan that starts with you.</h1><p class="mt-3">Create your profile to explore career paths, understand skill gaps and shape a learning journey that fits your ambitions.</p></div>
+      <span class="small text-white-50">© 2025 SkillSync · Student project demo</span>
+    </aside>
+    <section class="auth-content">
+      <div class="auth-form-wrap">
+        <a class="brand d-lg-none mb-4" href="index.html"><span class="brand-mark"><i class="fa-solid fa-link"></i></span><span class="brand-name">SkillSync</span></a>
+        <span class="eyebrow">Get started</span><h2 class="fw-bold mt-2 mb-1" style="color:var(--navy)">Create your account</h2><p class="text-muted-custom mb-4">Your career journey, built around you.</p>
+        <form id="register-form">
+          <div class="mb-3"><label class="form-label" for="full-name">Full name</label><input class="form-control" id="full-name" name="fullName" placeholder="e.g. Aarav Sharma" autocomplete="name" required></div>
+          <div class="mb-3"><label class="form-label" for="email">Email address</label><input class="form-control" type="email" id="email" name="email" placeholder="you@college.edu" autocomplete="email" required></div>
+          <div class="mb-3"><label class="form-label" for="college">College name</label><input class="form-control" id="college" name="college" placeholder="Your institution" required></div>
+          <div class="row g-3">
+            <div class="col-sm-7"><label class="form-label" for="department">Department</label><select class="form-select" id="department" name="department" required><option value="" selected disabled>Select department</option><option>Computer Science & Engineering</option><option>Information Technology</option><option>Electronics & Communication</option><option>Electrical Engineering</option><option>Mechanical Engineering</option><option>Other</option></select></div>
+            <div class="col-sm-5"><label class="form-label" for="year">Year of study</label><select class="form-select" id="year" name="year" required><option value="" selected disabled>Year</option><option>1st Year</option><option>2nd Year</option><option>3rd Year</option><option>4th Year</option></select></div>
+          </div>
+          <div class="mb-3 mt-3"><label class="form-label" for="password">Password</label><div class="password-wrap"><input class="form-control" type="password" id="password" name="password" placeholder="At least 8 characters" autocomplete="new-password" minlength="8" required><button class="password-toggle" type="button" data-target="password" aria-label="Show password"><i class="fa-regular fa-eye"></i></button></div></div>
+          <div class="mb-4"><label class="form-label" for="confirm-password">Confirm password</label><div class="password-wrap"><input class="form-control" type="password" id="confirm-password" name="confirmPassword" placeholder="Enter password again" autocomplete="new-password" required><button class="password-toggle" type="button" data-target="confirm-password" aria-label="Show password"><i class="fa-regular fa-eye"></i></button></div></div>
+          <div class="form-check mb-4"><input class="form-check-input" type="checkbox" id="terms" required><label class="form-check-label small" for="terms">I agree to the <a href="#" class="text-purple" data-action data-message="Terms of use can be linked here when the project terms are finalised.">terms of use</a> and privacy policy.</label></div>
+          <button type="submit" class="btn btn-primary w-100">Create account <i class="fa-solid fa-arrow-right ms-1"></i></button>
+        </form>
+        <p class="text-center text-muted-custom mt-4 mb-0">Already have an account? <a class="text-purple fw-bold" href="login.html">Log in</a></p>
+        <p class="text-center mt-3"><a class="small text-muted-custom" href="index.html"><i class="fa-solid fa-arrow-left me-1"></i>Back to home</a></p>
+      </div>
+    </section>
+  </main>
+  <div id="toast-root" class="toast-container position-fixed bottom-0 end-0 p-3"></div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script><script src="js/api.js"></script><script src="js/main.js"></script><script src="js/validation.js"></script>
+</body>
+</html>

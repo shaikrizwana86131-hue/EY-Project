@@ -1,0 +1,11 @@
+@media (max-width: 575.98px) {
+  .container { padding-right: 1.15rem; padding-left: 1.15rem; }
+  .btn-lg { width: 100%; }
+  .hero .btn-lg { width: auto; }
+  .auth-content .btn { width: 100%; }
+  .stat-card { padding: 1rem; }
+  .stat-value { font-size: 1.55rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; }
+}
